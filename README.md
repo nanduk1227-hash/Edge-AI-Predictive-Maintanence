@@ -8,4 +8,4 @@ An individual prototype combining **Embedded Systems (ESP32)**, **IoT/Display mo
 - ESP32 bring-up, onboard & external LED control, push-button input, and serial logging
 - Sensor testing (including DS18B20 temperature sensing)
 - Upcoming: Multi-sensor / DC motor fault monitoring, IoT display alerts, and Edge AI model integration
--
+
