@@ -16,6 +16,8 @@ An individual prototype combining **Embedded Systems (ESP32)**, **IoT/Display mo
 - Displaying real-time alerts/status on an IoT display
 - Building and testing Edge AI / machine learning logic for predictive maintenance
 ## Test Evidence & Screenshots
-- **DS18B20 Sensor Test:** `![DS18B20 Test](IMG_20261205_133446.jpg.jpeg)`
-- **External LED Test:** `![External LED Test](Screenshot_2026_1206_075400.jpg.jpeg)`
-- **Pushbutton Test:** `![Pushbutton Test](IMG_20261205_143900.jpg.jpeg)`
+## Test Evidence & Screenshots
+- **DS18B20 Sensor Test:** ![DS18B20 Sensor Test](IMG_20261205_133446.jpg)
+- **External LED Test:** ![External LED Test](Screenshot_2026_1206_075400.jpg)
+- **Pushbutton Test:** ![Pushbutton Test](IMG_20261205_143900.jpg)
+
