@@ -20,4 +20,10 @@ An individual prototype combining **Embedded Systems (ESP32)**, **IoT/Display mo
 - **DS18B20 Sensor Test:** ![DS18B20 Sensor Test](IMG_20261205_133446.jpg)
 - **External LED Test:** ![External LED Test](Screenshot_2026_1206_075400.jpg)
 - **Pushbutton Test:** ![Pushbutton Test](IMG_20261205_143900.jpg)
+### Test: ESP32 with MPU6050 & DS18B20 Temperature Sensor
 
+Program uploaded via **Arduino IDE** and tested with **ESP32**, **MPU6050**, and **DS18B20** temperature sensor.
+
+| Test 1 | Test 2 | Test 3 |
+| :---: | :---: | :---: |
+| ![Test 1](IMG_20261209_161035.jpg) | ![Test 2](IMG_20261209_161038.jpg) | ![Test 3](IMG_20261209_161302.jpg) |
