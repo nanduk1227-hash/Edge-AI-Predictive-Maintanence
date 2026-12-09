@@ -24,6 +24,6 @@ An individual prototype combining **Embedded Systems (ESP32)**, **IoT/Display mo
 
 Program uploaded via **Arduino IDE** and tested with **ESP32**, **MPU6050**, and **DS18B20** temperature sensor.
 
-| Test 1 | Test 2 | Test 3 |
+| Test 1 |
 | :---: | :---: | :---: |
 | ![Test 1](IMG_20261209_161035.jpg) | ![Test 2](IMG_20261209_161038.jpg) | ![Test 3](IMG_20261209_161302.jpg) |
