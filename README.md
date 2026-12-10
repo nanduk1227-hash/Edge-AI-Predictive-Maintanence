@@ -27,3 +27,7 @@ Program uploaded via **Arduino IDE** and tested with **ESP32**, **MPU6050**, and
 | Test 1 |
 | :---: | :---: | :---: |
 | ![Test 1](IMG_20261209_161035.jpg) | ![Test 2](IMG_20261209_161038.jpg) | ![Test 3](IMG_20261209_161302.jpg) |
+### INA219 Sensor Testing with ESP32
+![INA219 Test 1](IMG_20261210_131106.jpg)
+![INA219 Test 2](IMG_20261210_131112.jpg)
+![INA219 Test 3](IMG_20261210_131134.jpg)
