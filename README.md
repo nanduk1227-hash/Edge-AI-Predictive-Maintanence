@@ -31,3 +31,4 @@ Program uploaded via **Arduino IDE** and tested with **ESP32**, **MPU6050**, and
 ![INA219 Test 1](IMG_20261210_131106.jpg)
 ![INA219 Test 2](IMG_20261210_131112.jpg)
 ![INA219 Test 3](IMG_20261210_131134.jpg)
+**RPM & Hall Effect Sensor Test:** [Video 1](https://github.com/nanduk1227-hash/Edge-AI-Predictive-Maintainance/raw/main/linkedin_video_1.mp4) | [Video 2](https://github.com/nanduk1227-hash/YOUR_REPO_NAME/raw/main/linkedin_video_2.mp4)
