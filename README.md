@@ -32,4 +32,8 @@ Program uploaded via **Arduino IDE** and tested with **ESP32**, **MPU6050**, and
 ![INA219 Test 2](IMG_20261210_131112.jpg)
 ![INA219 Test 3](IMG_20261210_131134.jpg)
 **RPM & Hall Effect Sensor Test:**(https://github.com/nanduk1227-hash/Edge-AI-Predictive-Maintanence/issues/1#issue-7007305171) 
+## Full Setup — Edge-AI Predictive Maintenance for DC Motors
 
+Complete breadboard wiring and hardware layout for the **Edge-AI Predictive Maintenance for DC Motors** mini-project (ESP32, L298N motor driver, 12V geared DC motor, MPU6050, DS18B20, status LEDs, and BC547-driven buzzer).
+
+![Full Setup — Edge-AI Predictive Maintenance for DC Motors](IMG_20261221_224003.jpg)
