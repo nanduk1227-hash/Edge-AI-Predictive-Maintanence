@@ -37,3 +37,19 @@ Program uploaded via **Arduino IDE** and tested with **ESP32**, **MPU6050**, and
 Complete breadboard wiring and hardware layout for the **Edge-AI Predictive Maintenance for DC Motors** mini-project (ESP32, L298N motor driver, 12V geared DC motor, MPU6050, DS18B20, status LEDs, and BC547-driven buzzer).
 
 ![Full Setup — Edge-AI Predictive Maintenance for DC Motors](IMG_20261221_224003.jpg)
+
+ ## Project Summary
+An end-to-end Edge-AI predictive maintenance pipeline for a 12V DC motor using an ESP32, L298N motor driver, and sensors to collect readings, train models, and monitor motor health.
+
+## Final Breadboard Connection
+![Full Setup — Edge-AI Predictive Maintenance for DC Motors](assets/breadboard_connection.jpg)
+
+## Folder Guide
+* `firmware/` — Arduino IDE `.ino` sketches for ESP32 hardware and sensor testing.
+* `DC_Motor_Dataset/` — Multi-state CSV datasets and Python scripts for feature building, training, and live monitoring.
+* `assets/` — Breadboard wiring and hardware setup photos.
+
+## How to Run
+1. Flash the `.ino` sketch from `firmware/` to the ESP32 using Arduino IDE and verify the readings in the Serial Monitor.
+2. Run the Python scripts in `DC_Motor_Dataset/` to prepare features, train or load the model, and monitor live predictions.
+
