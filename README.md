@@ -49,4 +49,8 @@ An end-to-end Edge-AI predictive maintenance pipeline for a 12V DC motor using a
 ## How to Run
 1. Flash the `DAY_6_ALL_SENSORS_READINGS_COLLECT.ino` sketch from `firmware/` to the ESP32 using Arduino IDE and verify the readings in the Serial Monitor.
 2. Run the Python scripts in `DC_Motor_Dataset/` to prepare features, train or load the model, and monitor live predictions.
+## Live Side-by-Side Demo
+Watch the synchronized hardware rig (`video_1` style bench view with LEDs, OLED, and buzzer) and `live_esp32_monitor.py` terminal output (`NORMAL`, `LOW_RPM`, and `OFF` states):
+- **GitHub Release:** Download `side_by_side_demo.mp4` from **Releases** (`v1.0-demo`).
+- **LinkedIn Showcase:** Published in the project showcase post alongside the repository link.
 
