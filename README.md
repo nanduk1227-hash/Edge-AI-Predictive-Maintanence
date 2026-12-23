@@ -51,6 +51,7 @@ An end-to-end Edge-AI predictive maintenance pipeline for a 12V DC motor using a
 2. Run the Python scripts in `DC_Motor_Dataset/` to prepare features, train or load the model, and monitor live predictions.
 ## Live Side-by-Side Demo
 Watch the synchronized hardware rig (`video_1` style bench view with LEDs, OLED, and buzzer) and `live_esp32_monitor.py` terminal output (`NORMAL`, `LOW_RPM`, and `OFF` states):
-- **GitHub Release:** Download `side_by_side_demo.mp4` from **Releases** (`v1.0-demo`).
-- **LinkedIn Showcase:** Published in the project showcase post alongside the repository link.
+* **Demo Video (GitHub Releases):** [v1.0-demo Release](https://github.com/nanduk1227-hash/Edge-AI-Predictive-Maintanence/releases/tag/v1.0-demo)
+
+
 
